@@ -12,33 +12,10 @@
 
 | Project | Overview | Verified Metrics & Stack |
 | :--- | :--- | :--- |
-| **SigVerify** *(Coming Soon)*<br><sub>Offline Handwritten Signature Verification</sub> | Writer-independent 3-shot `MobileNetV2` embedder (709K params, dual ink-gated spatial heads, 1600-D embedding) trained on writer-disjoint CEDAR & BHSig260 (315 writers) and deployed in a native Android app with Python-vs-Android parity tests. | **2.66 MB FP32 TFLite** (`8.10e-5` max parity diff); **9.08% EER / 0.9680 ROC-AUC / 91.19% accuracy** combined (**10.88% skilled EER**, **7.17% Hindi EER**) across 48 unseen real-paper writers.<br>`PyTorch` `TFLite` `Kotlin` `Jetpack Compose` |
+| **[SigVerify](https://github.com/mezoo191/SigVerify)**<br><sub>Offline Handwritten Signature Verification</sub> | Writer-independent 3-shot `MobileNetV2` embedder (709K params, dual ink-gated spatial heads, 1600-D embedding) trained on writer-disjoint CEDAR & BHSig260 (315 writers) and deployed in a native Android app with Python-vs-Android parity tests. | **2.66 MB FP32 TFLite** (`8.10e-5` max parity diff); **9.08% EER / 0.9680 ROC-AUC / 91.19% accuracy** combined (**10.88% skilled EER**, **7.17% Hindi EER**) across 48 unseen real-paper writers.<br>`TensorFlow` `TFLite` `Kotlin` `Jetpack Compose` |
 | **[News Search Engine](https://github.com/mezoo191/Data-Mining-IR)**<br><sub>`mezoo191/Data-Mining-IR`</sub> | Hybrid lexical and semantic retrieval engine over **209,527 news articles** combining inverted indexing, BM25, TF-IDF, Rocchio relevance feedback, dense BERT (`all-MiniLM-L6-v2`) embeddings, and Reciprocal Rank Fusion. | Single-digit ms lexical search, **39 `pytest` tests**, containerized API + web UI.<br>`Python` `FastAPI` `React` `Vite` `Docker` |
-| **Deep Learning from First Principles** *(Coming Soon)*<br><sub>Vectorized MLP in NumPy vs. Keras</sub> | Arbitrary-depth `float32`/`float64`-safe MLP built from scratch in pure NumPy and audited numerically against Keras. | Two-sided finite-difference gradient check (`<= 1.8e-10` error), 1-step SGD/loss parity vs. Keras (`< 1e-7` param diff), 5-seed Iris & 10-class MNIST match (**95.03% ± 0.41%** vs. **94.66% ± 0.40%**), and **34.6×** stronger initial gradient norm for BCE over MSE on Sigmoid.<br>`Python` `NumPy` `TensorFlow` `Keras` |
+| **[Deep Learning from First Principles](https://github.com/mezoo191/Neural-Network-From-Scratch)**<br><sub>Vectorized MLP in NumPy vs. Keras</sub> | Arbitrary-depth `float32`/`float64`-safe MLP built from scratch in pure NumPy and audited numerically against Keras. | Two-sided finite-difference gradient check (`<= 1.8e-10` error), 1-step SGD/loss parity vs. Keras (`< 1e-7` param diff), 5-seed Iris & 10-class MNIST match (**95.03% ± 0.41%** vs. **94.66% ± 0.40%**), and **34.6×** stronger initial gradient norm for BCE over MSE on Sigmoid.<br>`Python` `NumPy` `TensorFlow` `Keras` |
 | **[AI Prompt Library & Workbench](https://github.com/ebrahim-rabie/AI-Prompt-Library-Workbench)** *(In Progress)*<br><sub>Full-Stack Prompt Engineering Workbench</sub> | Collaborative prompt management platform featuring RBAC, draft locking, version history, and rule-based prompt review. | Relational schema and backend workflow for iterative prompt engineering.<br>`Python` `Flask` `SQLAlchemy` `PostgreSQL` `SQLite` |
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stats?username=mezoo191&theme=github-dark&mode=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mezoo191&theme=github-light&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=mezoo191&theme=github-dark&mode=dark" alt="Mazen Ahmed's GitHub Stats" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mezoo191&theme=nightowl&hide_border=true&cache_seconds=86400" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=mezoo191&theme=default&hide_border=true&cache_seconds=86400" />
-    <img src="https://streak-stats.demolab.com/?user=mezoo191&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Mazen Ahmed's GitHub Streak" width="49%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stack?username=mezoo191&theme=github-dark&mode=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mezoo191&theme=github-light&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=mezoo191&theme=github-dark&mode=dark" alt="Mazen Ahmed's Top Languages and Stack" />
-  </picture>
-</p>
 
 ## 🛠️ Languages & Tools
 
