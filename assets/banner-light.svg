@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216" width="900" height="216" role="img" aria-labelledby="title desc">
+  <title id="title">Mazen Ahmed - CS and AI Undergraduate at Zewail City</title>
+  <desc id="desc">Light-mode header for Mazen Ahmed (mezoo191), CS and AI undergraduate at Zewail City focusing on Applied Deep Learning, Information Retrieval, and On-Device ML, paired with a vector-space retrieval and embedding plot.</desc>
+
+  <defs>
+    <radialGradient id="plotGlowLight" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#E6F4F1" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#F6F8FA" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentStrokeLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.95" />
+    </linearGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .pulse-ring {
+        transform-origin: 682px 108px;
+        animation: pulse 3.6s ease-out infinite;
+      }
+      @keyframes pulse {
+        0% { opacity: 0.5; r: 6; }
+        70% { opacity: 0; r: 17; }
+        100% { opacity: 0; r: 17; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring { animation: none; opacity: 0.2; }
+      }
+    </style>
+  </defs>
+
+  <!-- Seamless GitHub light canvas frame -->
+  <rect x="0.75" y="0.75" width="898.5" height="214.5" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5" />
+  <rect x="528" y="2" width="370" height="212" rx="10" fill="url(#plotGlowLight)" />
+
+  <!-- Subtle architectural divider -->
+  <line x1="528" y1="24" x2="528" y2="192" stroke="#D8DEE4" stroke-width="1" />
+
+  <!-- Left Identity Zone -->
+  <g transform="translate(40, 0)">
+    <text x="0" y="48" class="mono" font-size="12.5" font-weight="600" fill="#0F766E">@mezoo191</text>
+    <text x="86" y="48" class="mono" font-size="12" fill="#656D76">/ giza, egypt</text>
+
+    <text x="0" y="96" class="sans" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#1F2328">Mazen Ahmed</text>
+
+    <text x="0" y="126" class="sans" font-size="15.5" font-weight="500" fill="#32383F">CS &amp; AI Undergraduate, Zewail City</text>
+    <text x="0" y="150" class="sans" font-size="13.5" font-weight="400" fill="#59636E">Applied Deep Learning, Information Retrieval &amp; On-Device ML</text>
+
+    <!-- Focused internship status pill -->
+    <rect x="0" y="168" width="392" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <circle cx="14" cy="181" r="3.5" fill="#0F766E" />
+    <text x="26" y="185" class="mono" font-size="11.5" fill="#24292F">Targeting AI Engineering &amp; Data Science Internships</text>
+  </g>
+
+  <!-- Right Scientific Vector-Space / Retrieval Plot -->
+  <g aria-hidden="true">
+    <!-- Precision coordinate grid -->
+    <g stroke="#E5EAEF" stroke-width="0.9">
+      <line x1="564" y1="34" x2="862" y2="34" />
+      <line x1="564" y1="66" x2="862" y2="66" />
+      <line x1="564" y1="98" x2="862" y2="98" />
+      <line x1="564" y1="130" x2="862" y2="130" />
+      <line x1="598" y1="26" x2="598" y2="162" />
+      <line x1="636" y1="26" x2="636" y2="162" />
+      <line x1="674" y1="26" x2="674" y2="162" />
+      <line x1="712" y1="26" x2="712" y2="162" />
+      <line x1="750" y1="26" x2="750" y2="162" />
+      <line x1="788" y1="26" x2="788" y2="162" />
+      <line x1="826" y1="26" x2="826" y2="162" />
+    </g>
+
+    <!-- Axes -->
+    <line x1="564" y1="26" x2="564" y2="162" stroke="#AFB8C1" stroke-width="1.2" />
+    <line x1="564" y1="162" x2="862" y2="162" stroke="#AFB8C1" stroke-width="1.2" />
+    <text x="556" y="33" text-anchor="end" class="mono" font-size="9" fill="#656D76">y</text>
+    <text x="860" y="155" text-anchor="end" class="mono" font-size="9" fill="#656D76">emb</text>
+
+    <!-- Soft cluster boundaries -->
+    <ellipse cx="792" cy="74" rx="52" ry="33" transform="rotate(-14 792 74)" fill="#0F766E" fill-opacity="0.06" stroke="#0F766E" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="3 3" />
+    <ellipse cx="614" cy="130" rx="40" ry="24" transform="rotate(-12 614 130)" fill="#656D76" fill-opacity="0.06" stroke="#8C959F" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3" />
+
+    <!-- Separating margin boundary -->
+    <line x1="634" y1="160" x2="714" y2="28" stroke="#9EA7B3" stroke-width="1" stroke-dasharray="4 4" />
+
+    <!-- Secondary cluster nodes -->
+    <g fill="#768390">
+      <circle cx="590" cy="138" r="3" />
+      <circle cx="607" cy="121" r="3" />
+      <circle cx="626" cy="139" r="3.5" />
+      <circle cx="635" cy="122" r="2.8" />
+    </g>
+
+    <!-- Semantic / target cluster edges -->
+    <g stroke="#0F766E" stroke-opacity="0.3" stroke-width="1">
+      <line x1="762" y1="68" x2="794" y2="54" />
+      <line x1="762" y1="68" x2="792" y2="86" />
+      <line x1="794" y1="54" x2="826" y2="70" />
+      <line x1="792" y1="86" x2="826" y2="70" />
+      <line x1="792" y1="86" x2="772" y2="99" />
+    </g>
+
+    <!-- Top-k retrieval vectors from query q -->
+    <line x1="682" y1="108" x2="762" y2="68" stroke="url(#accentStrokeLight)" stroke-width="1.8" />
+    <line x1="682" y1="108" x2="792" y2="86" stroke="#0F766E" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2" />
+
+    <!-- Target cluster nodes -->
+    <circle cx="762" cy="68" r="4.5" fill="#0F766E" />
+    <circle cx="794" cy="54" r="3.5" fill="#0F766E" fill-opacity="0.85" />
+    <circle cx="792" cy="86" r="4" fill="#0F766E" fill-opacity="0.9" />
+    <circle cx="826" cy="70" r="3.5" fill="#0F766E" fill-opacity="0.75" />
+    <circle cx="772" cy="99" r="3" fill="#0F766E" fill-opacity="0.65" />
+
+    <!-- Query / anchor embedding node -->
+    <circle cx="682" cy="108" r="10" fill="#B45309" fill-opacity="0.14" class="pulse-ring" />
+    <circle cx="682" cy="108" r="5" fill="#B45309" />
+
+    <!-- Minimal domain annotations -->
+    <text x="682" y="127" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#B45309">q</text>
+    <text x="738" y="54" text-anchor="middle" class="mono" font-size="9.5" fill="#0F766E">cos(q, d)</text>
+
+    <!-- Verified domain scale footer -->
+    <text x="564" y="191" class="mono" font-size="10" fill="#656D76">1600-D embed</text>
+    <text x="713" y="191" text-anchor="middle" class="mono" font-size="10" fill="#656D76">209K docs</text>
+    <text x="862" y="191" text-anchor="end" class="mono" font-size="10" fill="#656D76">&lt;1e-10 grad</text>
+  </g>
+</svg>
